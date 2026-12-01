@@ -9,7 +9,7 @@ ROOT="$SURNAME"
 # 9. Дерево каталогів та файли з даними студента
 mkdir -p "$ROOT/DEE" "$ROOT/SEE" "$ROOT/SSS"
 
-NAME_FILE="$ROOT/DEE/${NAME}.txt"
+NAME_FILE="$ROOT/DEE/${FIRSTNAME}.txt"
 SURNAME_FILE="$ROOT/SSS/${SURNAME}.txt"
 
 printf "%s\n" "$EMAIL" > "$NAME_FILE"
@@ -28,7 +28,12 @@ else
 fi
 
 # 13. Помилки 404 в Apache-логах
-LOG_PATH="./logs/${LOGFILE}"
+if [[ "$LOGFILE" == logs/* ]]; then
+  LOG_PATH="./${LOGFILE}"
+else
+  LOG_PATH="./logs/${LOGFILE}"
+fi
+
 if [[ ! -f "$LOG_PATH" ]]; then
   echo "[ERROR] Лог-файл не знайдено: $LOG_PATH" >&2
   exit 1
