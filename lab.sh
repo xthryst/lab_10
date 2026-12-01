@@ -40,11 +40,11 @@ if [[ ! -f "$LOG_PATH" ]]; then
 fi
 
 echo "--- Помилки 404 у файлі $LOG_PATH ---"
-ERRORS_404=$(grep -E '(^|[[:space:]"])404([[:space:]]|$)' "$LOG_PATH" || true)
+ERRORS_404=$(grep -E 'HTTP/[0-9.]+" 404 ' "$LOG_PATH" || true)
 if [[ -n "$ERRORS_404" ]]; then
   printf "%s\n" "$ERRORS_404"
   COUNT_404=$(printf "%s\n" "$ERRORS_404" | wc -l | tr -d ' ')
 else
   COUNT_404=0
 fi
-echo "Кількість помилок 404: $COUNT_404"
+echo "Кількість 404: $COUNT_404"
