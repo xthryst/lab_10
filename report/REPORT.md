@@ -30,7 +30,8 @@
 
 
 ## 12. GitHub
-(скріншот зеленої галочки Actions)
+<img width="589" height="167" alt="image" src="https://github.com/user-attachments/assets/04ca711b-7d8e-44a0-ad21-6f75ffc23124" />
+
 
 ## 13. Помилки 404
 (кількість та вивід)
