@@ -28,14 +28,12 @@ else
 fi
 
 # 13. Помилки 404 в Apache-логах
-if [[ "$LOGFILE" == logs/* ]]; then
-  LOG_PATH="./${LOGFILE}"
+if [[ -f "$LOGFILE" ]]; then
+  LOG_PATH="$LOGFILE"
+elif [[ -f "./logs/$LOGFILE" ]]; then
+  LOG_PATH="./logs/$LOGFILE"
 else
-  LOG_PATH="./logs/${LOGFILE}"
-fi
-
-if [[ ! -f "$LOG_PATH" ]]; then
-  echo "[ERROR] Лог-файл не знайдено: $LOG_PATH" >&2
+  echo "[ERROR] Лог-файл не знайдено: $LOGFILE" >&2
   exit 1
 fi
 
