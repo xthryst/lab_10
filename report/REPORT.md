@@ -26,7 +26,8 @@
 <img width="554" height="823" alt="image" src="https://github.com/user-attachments/assets/21268fb2-e76b-4e66-a675-5c143e2d8eea" />
 
 ## 9–11. Скрипт lab.sh
-(скріншот дерева каталогів, вивід перевірки email)
+<img width="637" height="128" alt="image" src="https://github.com/user-attachments/assets/e28236dd-7be5-4972-9b7a-fbb5f5666906" />
+
 
 ## 12. GitHub
 (скріншот зеленої галочки Actions)
