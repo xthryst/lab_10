@@ -10,6 +10,7 @@
 ## 4. IP-адреса та маска
 <img width="554" height="592" alt="image" src="https://github.com/user-attachments/assets/1e14de31-536a-419e-9340-5b20d53ee8be" />
 <img width="554" height="600" alt="image" src="https://github.com/user-attachments/assets/f9384556-18c3-43fd-b2e0-3cbca977ac56" />
+
 ## 5. systeminfo
 <img width="554" height="417" alt="image" src="https://github.com/user-attachments/assets/2ffdb935-f34e-4091-a4a7-694f28876561" />
 <img width="554" height="288" alt="image" src="https://github.com/user-attachments/assets/eb549e4e-cdf5-4278-8828-b35dc3b171e6" />
@@ -34,6 +35,8 @@
 
 
 ## 13. Помилки 404
-(кількість та вивід)
+<img width="633" height="97" alt="image" src="https://github.com/user-attachments/assets/702405bc-9b49-4908-bcd6-e1ad78ecbbb4" />
+
 
 ## Висновок
+Під час виконання лабораторної роботи №10 було налаштовано файл конфігурації config.env та реалізовано bash-скрипт lab.sh для автоматичного створення структури каталогів і файлів студента, їх копіювання та валідації email за допомогою регулярного виразу. Також було налаштовано пошук і підрахунок помилок 404 в Apache-логах та пройдено повну автоматичну перевірку в GitHub Actions.
